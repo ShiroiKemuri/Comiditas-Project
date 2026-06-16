@@ -12,7 +12,7 @@ import lombok.Setter;
 
 public class LoginRequest {
 
-    private String user;
+    private String username;
     private String password;
 
 }
